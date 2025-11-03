@@ -1,13 +1,20 @@
 {
-  "name": "Nycolas-Salvego_Codespaces",
-  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "name": "Codespaces - demo (com Dockerfile)",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
   "forwardPorts": [8080],
-  "postCreateCommand": "pip install -r requirements.txt",
+  "postCreateCommand": "pip install -r requirements.txt || true",
+  "workspaceFolder": "/workspace",
   "customizations": {
     "vscode": {
       "extensions": [
-        "ms-python.python"
+        "ms-python.python",
+        "ms-azuretools.vscode-docker"
       ]
     }
   }
 }
+
+
